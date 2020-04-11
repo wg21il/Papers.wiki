@@ -1,4 +1,3 @@
-Here are some contacts
 
 * ISO/IEC JTC1/SC22/WG21 Israel NB
    * nb@corecpp.org.il
