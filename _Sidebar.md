@@ -1,3 +1,3 @@
 * How To
 * Procedures
-* Contacts
+* [Contacts](https://github.com/wg21il/Papers/wiki/Contacts)
