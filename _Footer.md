@@ -1,0 +1,1 @@
+![Israel NB Logo](https://github.com/wg21il/logo/blob/master/cpp-nb.png)
