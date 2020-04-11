@@ -1,3 +1,3 @@
-How To
-Procedures
-Contacts
+* How To
+* Procedures
+* Contacts
